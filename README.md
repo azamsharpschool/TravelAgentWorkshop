@@ -71,7 +71,7 @@ By the end of this workshop, you will have built a working AI travel assistant a
 The goal is to move beyond applications that simply generate responses and start building applications that can understand requests, make decisions, and take action.
 
 ## Source Code 
-- [Starter Project]
+- [Starter Project](/TravelApp-Starter.zip)
 - [Final Project](/TravelApp-Final.zip)
 
 ## Additional Resources
