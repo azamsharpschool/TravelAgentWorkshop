@@ -70,7 +70,9 @@ By the end of this workshop, you will have built a working AI travel assistant a
 
 The goal is to move beyond applications that simply generate responses and start building applications that can understand requests, make decisions, and take action.
 
-## Source Code 
+## Resources 
+- [Foundation Models Official Documentation](https://developer.apple.com/documentation/foundationmodels)
+- [OpenAI Decision Models](https://developers.openai.com/api/docs/guides/decisions)
 - [Starter Project](/TravelApp-Starter.zip)
 - [Final Project](/TravelApp-Final.zip)
 
