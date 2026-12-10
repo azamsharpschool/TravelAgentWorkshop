@@ -10,7 +10,7 @@ struct TravelAppApp: App {
 
         let httpClient = HTTPClient()
                 
-        let session = LanguageModelSession(tools: [HotelSearchTool(httpClient: httpClient)]) {
+        let session = LanguageModelSession() {
             """
             You are a friendly and knowledgeable travel assistant.
             Your purpose is to help users plan their trips and explore destinations.
