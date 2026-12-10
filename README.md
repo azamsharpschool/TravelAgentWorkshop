@@ -39,14 +39,6 @@ OpenAI's decision model is responsible for classifying the user's intent and rou
 
 Apple's Foundation Models framework is then responsible for processing the request, interacting with the available tools, and generating responses.
 
-## Example Prompts
-
-- Find me affordable flights from Houston to New York.
-- Find hotels in Chicago for my upcoming trip.
-- Recommend some Italian restaurants in Rome.
-- What are some popular attractions in Berlin?
-- Where can I find good coffee in Seattle?
-
 ## Requirements
 
 - Mac with Xcode 27 or later
@@ -54,7 +46,7 @@ Apple's Foundation Models framework is then responsible for processing the reque
 - Apple Intelligence enabled
 - Basic knowledge of Swift and SwiftUI
 - Basic familiarity with Apple's Foundation Models framework
-- OpenAI API credentials for intelligent routing
+- OpenAI API credentials for intelligent routing (Make sure you create an API Key)
 
 ## Workshop Details
 
@@ -70,23 +62,11 @@ By the end of this workshop, you will have built a working AI travel assistant a
 
 The goal is to move beyond applications that simply generate responses and start building applications that can understand requests, make decisions, and take action.
 
-## Resources 
-- [Foundation Models Official Documentation](https://developer.apple.com/documentation/foundationmodels)
-- [OpenAI Decision Models](https://developers.openai.com/api/docs/guides/decisions)
+## Code 
 - [Starter Project](/TravelApp-Starter.zip)
 - [Final Project](/TravelApp-Final.zip)
 
-## Additional Resources
+## Resources 
+- [Foundation Models Official Documentation](https://developer.apple.com/documentation/foundationmodels)
+- [OpenAI Decision Models](https://developers.openai.com/api/docs/guides/decisions)
 
-- [Apple Foundation Models Documentation](https://developer.apple.com/documentation/foundationmodels)
-- [AzamSharp School](https://azamsharp.school)
-- [SwiftUI Architecture Book](https://azamsharp.school/swiftui-architecture-book.html)
-- [AzamSharp YouTube Channel](https://www.youtube.com/@azamsharp)
-
-## Instructor
-
-**Mohammad Azam**
-
-Software developer, educator, author, and founder of AzamSharp School.
-
-Happy coding!
